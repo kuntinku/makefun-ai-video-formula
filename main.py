@@ -26,6 +26,8 @@ ENTRY = (
 )
 
 # The competition gates entry.txt at 1-1000 characters (line + newline).
+# Enforced here so an over-long formula fails loudly at build time,
+# not silently on the server.
 MAX_CHARS = 1000
 
 
